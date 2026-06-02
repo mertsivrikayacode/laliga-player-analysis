@@ -19,4 +19,4 @@ Colab Link: https://colab.research.google.com/gist/mertsivrikayacode/68c0b05eac8
 Python, pandas, matplotlib, numpy, Google Colab
 
 ## Data Sources
-FootyStats — May 2026
+FootyStats, LaLiga Official, FotMob — May 2026
